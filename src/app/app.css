@@ -1,0 +1,78 @@
+ @import url(../styles.css);
+
+ .content {
+   max-width: 1300px;
+   margin: 0 auto;
+ }
+
+ .header {
+   margin-top: 30px;
+   height: 70px;
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+ }
+
+ .header a {
+   display: block;
+   width: 150px;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   border-top: 1px solid #232323;
+   border-radius: 20px;
+   padding-top: 10px;
+ }
+
+ .header img {
+   width: 35px;
+   height: 35px;
+ }
+
+ .header .logo {
+   width: 140px;
+   height: 140px;
+   border-top: 1px solid white;
+   border-bottom: 1px solid;
+   border-radius: 20px;
+ }
+
+ .section {
+   width: 1520px;
+   min-height: 600px;
+ }
+
+ .background {
+   width: 1520px;
+   min-height: 600px;
+   margin: 0 auto;
+   text-shadow: 1px 1px 5px;
+   text-align: center;
+   background-image: url(./appAssets/welcome.jpg);
+   background-repeat: no-repeat;
+   background-position: top;
+ }
+
+
+ .h1 {
+   padding-top: 50px;
+   letter-spacing: 35px;
+   word-spacing: 10px;
+   margin-bottom: 20px;
+ }
+
+ .footer {
+   width: 300px;
+   height: 35px;
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+   border-bottom: 1px solid #232323;
+   border-radius: 20px;
+   padding: 10px;
+ }
+
+ .footer img {
+   width: 30px;
+   height: 30px;
+ }

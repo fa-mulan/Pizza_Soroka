@@ -1,0 +1,27 @@
+@import url(../app.css);
+
+.menuBg {
+    width: 1200px;
+    background: linear-gradient(190deg, white 75%, yellow);
+    /* background: linear-gradient(190deg, white, rgb(217, 141, 217)); */
+    background-size: 100% 100%;
+    background-color: white;
+    margin: 0 auto;
+    margin-bottom: 10px;
+    padding-bottom: 20px;
+}
+
+.menuPageGrid {
+    display: grid;
+    grid-template-columns: 1fr 800px 1fr;
+}
+
+h2 {
+    padding-top: 20px;
+    margin-bottom: 20px;
+}
+
+.hr {
+    margin-top: 10px;
+    margin-bottom: 10px;
+}

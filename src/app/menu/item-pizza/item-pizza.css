@@ -1,0 +1,77 @@
+:host {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    column-gap: 66px;
+    row-gap: 30px;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+}
+
+.pizzaItem {
+    margin: 0 auto;
+    width: 150px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.pizzaTitle {
+    margin-bottom: 5px;
+}
+
+.orderBtn {
+    width: 60px;
+    padding: 5px;
+    border-bottom: 1px solid #232323;
+    border-radius: 20px;
+    text-decoration: none;
+
+    color: #232323;
+    transition: 0.2s;
+}
+
+.orderBtn:hover {
+    background: linear-gradient(180deg, white, yellow);
+    cursor: pointer;
+}
+
+figure {
+    width: 150px;
+    position: relative;
+    overflow: hidden;
+}
+
+.pizzaPhoto {
+    width: 100%;
+    width: 150px;
+    height: 150px;
+    transition: 0.5s;
+    position: relative;
+}
+
+figcaption {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background: rgba(255, 255, 255, .7);
+    padding: 20px;
+    text-align: center;
+    opacity: 0;
+    transform: translateY(100%);
+    transition: 0.5s;
+}
+
+figure:hover figcaption {
+    opacity: 1;
+    transform: translateY(10px);
+}
+
+figure:hover .pizzaPhoto {
+    transform: scale(1.2);
+}

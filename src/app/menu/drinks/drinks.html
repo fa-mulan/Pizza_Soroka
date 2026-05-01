@@ -1,0 +1,10 @@
+@for(item of arrayDrinks; track item){
+<div class="drinkItem">
+    <h3 class="drinkTitle">{{item.name}}</h3>
+    <figure>
+        <img class="drinkPhoto" src="{{item.src}}" alt="cola">
+    </figure>
+    <p class="drinkPrice">{{item.price}}</p>
+    <div class="orderBtn">Order</div>
+</div>
+}

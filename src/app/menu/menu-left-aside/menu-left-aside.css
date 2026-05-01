@@ -1,0 +1,15 @@
+:host {
+    height: 500px;
+    box-sizing: border-box;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.advertBg {
+    margin: 0 auto;
+    width: 180px;
+    height: 350px;
+    background: repeating-radial-gradient(circle, white 0px, yellow);
+    text-align: center;
+}

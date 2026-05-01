@@ -1,0 +1,58 @@
+:host {
+    display: block;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    width: 800px;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+.drinkItem {
+    margin: 0 auto;
+    width: 150px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.drinkTitle {
+    margin-bottom: 5px;
+}
+
+.orderBtn {
+    width: 60px;
+    padding: 5px;
+    border-bottom: 1px solid #232323;
+    border-radius: 20px;
+    text-decoration: none;
+    cursor: pointer;
+    color: #232323;
+    transition: 0.2s;
+}
+
+.orderBtn:hover {
+    background: linear-gradient(180deg, white, yellow);
+}
+
+figure {
+    width: 150px;
+    position: relative;
+    overflow: hidden;
+}
+
+.drinkPhoto {
+    width: 100%;
+    width: 150px;
+    height: 150px;
+    transition: 0.5s;
+    position: relative;
+}
+
+figure:hover .drinkPhoto {
+    transform: scale(1.2);
+}

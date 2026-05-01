@@ -1,0 +1,14 @@
+@for(item of arrayPizzas; track item){
+<div class="pizzaItem">
+    <h3 class="pizzaTitle">{{item.name}}</h3>
+    <figure>
+        <img class="pizzaPhoto" src="{{item.src}}" alt="pizza">
+        <figcaption>
+            <p class="pizzaDescription">{{item.description}}</p>
+        </figcaption>
+    </figure>
+    <p class="pizzaPrice">{{item.price}}</p>
+    <div (click)="order(item)"  class="orderBtn">Order</div>
+
+</div>
+}
