@@ -1,9 +1,9 @@
 import { Component, signal } from '@angular/core';
-import { AboutItem } from '../about-item/about-item';
+
 
 @Component({
   selector: 'app-about-section',
-  imports: [AboutItem],
+  imports: [],
   templateUrl: './about-section.html',
   styleUrl: './about-section.css',
 })
